@@ -1,0 +1,7 @@
+name: unread-mark
+version: 0.1.0
+manifest_version: 2
+description: 新UIのサイドバーの未読マークを、大きな橙色のゆっくり明滅する点と太字のタイトルで目立たせる（見た目のみ）
+author: hir0
+license: MIT
+tags: [desktop, sidebar, unread, style]
